@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>📚 Smart Study Planner</h2>
+    <p class="subtitle">Organize your study schedule and boost productivity</p>
+
+    <div class="task-input">
+      <input type="text" id="taskName" placeholder="Enter study goal...">
+      <input type="text" id="taskNotes" placeholder="Add quick notes...">
+      <select id="taskPriority">
+    <option value="Low">Low ⚪</option>
+    <option value="Medium">Medium 🟡</option>
+    <option value="High">High 🔴</option>
+  </select>
+      <input type="date" id="taskDate">
+      <button onclick="addTask()">➕ Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="progress">
+      <p><b>Progress:</b></p>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ❤️ for students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
